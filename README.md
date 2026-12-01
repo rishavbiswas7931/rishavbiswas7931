@@ -1,16 +1,14 @@
 <div align="center">
 
-<img src="https://avatars.githubusercontent.com/u/363721863?v=4" width="112" style="border-radius:50%" alt="Rishav Biswas GitHub avatar"/>
+# RISHAV BISWAS
 
-# Rishav Biswas
+### AI OPERATIONS · DATA ANNOTATION · AI EVALUATION · PROJECT COORDINATION
 
-### AI Operations · Data Annotation · AI Evaluation · Project Coordination
+**Operations experience | AI project exposure | Structured execution**
 
-<img src="https://readme-typing-svg.demolab.com?font=Manrope&weight=600&size=18&pause=1000&color=8FC9E8&center=true&vCenter=true&width=760&lines=AI+Project+Work+%26+Evaluation;Operations+%26+Stakeholder+Coordination;Document+Quality+%26+Process+Discipline;Learning%2C+adapting%2C+building+every+day" alt="Animated introduction"/>
-
-[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-14263B?style=for-the-badge&logo=googlechrome&logoColor=9BD5E5)](https://rishavbiswas7931.github.io/rishavbiswas7931/)
-[![GitHub](https://img.shields.io/badge/GitHub-Profile-14263B?style=for-the-badge&logo=github)](https://github.com/rishavbiswas7931)
-[![Open to Work](https://img.shields.io/badge/Status-Open%20to%20Opportunities-14263B?style=for-the-badge&logo=handshake&logoColor=7BE0B6)](https://github.com/rishavbiswas7931)
+[![Portfolio](https://img.shields.io/badge/PORTFOLIO-OPEN-19324A?style=for-the-badge)](https://rishavbiswas7931.github.io/rishavbiswas7931/)
+[![GitHub](https://img.shields.io/badge/GITHUB-PROFILE-19324A?style=for-the-badge&logo=github)](https://github.com/rishavbiswas7931)
+[![Followers](https://img.shields.io/github/followers/rishavbiswas7931?style=for-the-badge&color=19324A)](https://github.com/rishavbiswas7931?tab=followers)
 
 </div>
 
@@ -18,106 +16,69 @@
 
 <table>
 <tr>
-<td width="60%" valign="top">
+<td width="62%" valign="top">
 
-## About
+## Professional summary
 
-I am an operations and coordination professional with experience across AI-related project work, business operations, customer-facing environments, technical coordination and maritime operations.
+I am an operations and coordination professional with experience across business operations, customer-facing environments, technical coordination and maritime work. My recent project exposure includes AI-related workflows through Mercor's Project Odin and Ango Hub.
 
-My AI-related project exposure includes Mercor's Project Odin and work through Ango Hub, including project-based evaluation, transcription and matching tasks. I value accuracy, clear instructions, consistency and careful review.
+I am interested in roles where careful instruction-following, data quality, communication, operational discipline and structured delivery matter.
 
-I enjoy structured work, communicating with different stakeholders and learning how technology can solve practical problems.
+I bring practical industry experience and a willingness to learn new systems. I do not present myself as a software developer; my focus is on AI operations, annotation, evaluation support and project coordination.
 
 </td>
-<td width="40%" valign="top">
+<td width="38%" valign="top">
 
-## Quick profile
+## Profile
 
-- **Location:** West Bengal, India
-- **Focus:** AI operations & data quality
-- **Work style:** Structured and collaborative
-- **Availability:** Open to relevant opportunities
-- **Languages:** Bengali and English
+| | |
+|---|---|
+| Location | West Bengal, India |
+| Education | B.Sc. Nautical Science, IMU (2021) |
+| Languages | Bengali, English |
+| Focus | AI operations & data quality |
+| Availability | Open to relevant roles |
 
 </td>
 </tr>
 </table>
 
-## Experience
+## Experience overview
 
-| Organisation | Role / experience | Focus |
+| Organisation | Role / project | Relevant exposure |
 |---|---|---|
-| Bright Faith Pvt. Ltd. | State Coordinator | Business and channel operations |
-| Mercor | Project Odin – AI-related project work | Structured project deliverables |
-| Ango Hub | Korean POC / matching-related tasks | Transcription and matching |
-| OYO | Hospitality and operations experience | Customer-facing operations |
+| Bright Faith Pvt. Ltd. | State Coordinator | Business coordination, channel relationships, logistics and market development |
+| Mercor | Project Odin | Project-based marine procurement/operations tasks and structured deliverables |
+| Ango Hub | Korean POC / matching tasks | Transcription, matching and AI evaluation-related workflows |
+| OYO | Hospitality operations | Customer-facing service and operational coordination |
 | Biswas Global Group | Technical Head | Technical and operational coordination |
-| Synergy Maritime Pvt. Ltd. | Deck Cadet – 9-month contract | Maritime operations |
+| Synergy Maritime Pvt. Ltd. | Deck Cadet · 9-month contract | Procedure-led maritime environment |
 
-## Professional strengths
+## Education & credentials
+
+**B.Sc. Nautical Science** — Indian Maritime University, 2021
+
+| Credential | Details | Verification |
+|---|---|---|
+| Claude Academy | AI Fluency: Framework and Foundations · 28 Nov 2026 | [Verify badge](https://academy.claude.com/verify/11ccb4c0adc71ad27d2adcf1d57b6072) |
+| Mercor | Introduction to Agents · 6 Nov 2026 · MRC-2026-B6LXUY48 | [Verify certificate](https://work.mercor.com/learn/verify/MRC-2026-B6LXUY48) |
+| micro1 | Recognition for outstanding performance during AI interview · 16 Nov 2026 | Certificate image supplied |
+
+## Core working strengths
 
 <div align="center">
 
-| Operations | AI project workflows | Communication | Quality focus |
+| Process discipline | Stakeholder coordination | Data quality | Adaptability |
 |:---:|:---:|:---:|:---:|
-| Coordination | Evaluation tasks | Stakeholder handling | Accuracy |
-| Logistics | Transcription | Customer support | Guideline adherence |
+| Guideline adherence | Clear communication | Accuracy focus | Cross-industry exposure |
 
 </div>
 
-## Certifications & Recognition
+## GitHub activity
 
-<table>
-<tr>
-<td width="33%" valign="top">
-
-**Claude Academy**
-
-AI Fluency: Framework and Foundations
-
-Issued November 28, 2026.
-
-[Verify badge](https://academy.claude.com/verify/11ccb4c0adc71ad27d2adcf1d57b6072)
-
-</td>
-<td width="33%" valign="top">
-
-**Mercor**
-
-Introduction to Agents — Certificate of Recognition
-
-Completed November 6, 2026.
-
-Certificate: `MRC-2026-B6LXUY48`
-
-[Verify certificate](https://work.mercor.com/learn/verify/MRC-2026-B6LXUY48)
-
-</td>
-<td width="33%" valign="top">
-
-**micro1**
-
-AI Interview Recognition
-
-Outstanding performance during micro1's AI interview.
-
-Dated November 16, 2026.
-
-</td>
-</tr>
-</table>
-
-## GitHub dashboard
-
-<div align="center">
-
-<a href="https://github.com/rishavbiswas7931"><img src="https://img.shields.io/github/followers/rishavbiswas7931?label=Followers&style=for-the-badge&logo=github&color=20364f" alt="GitHub followers"></a>
-<a href="https://github.com/rishavbiswas7931?tab=repositories"><img src="https://img.shields.io/badge/Public%20repositories-View%20projects-20364f?style=for-the-badge&logo=github" alt="View public repositories"></a>
-<a href="https://github.com/rishavbiswas7931"><img src="https://img.shields.io/badge/Activity-View%20contributions-20364f?style=for-the-badge&logo=github" alt="View contributions"></a>
-
-</div>
-
-### Contribution activity
+- [Browse public repositories](https://github.com/rishavbiswas7931?tab=repositories)
+- [View contribution history](https://github.com/rishavbiswas7931)
+- [View followers](https://github.com/rishavbiswas7931?tab=followers)
 
 <div align="center">
 
@@ -125,15 +86,12 @@ Dated November 16, 2026.
 
 </div>
 
-> The dashboard links directly to live GitHub data. No third-party statistics cards are embedded here, so broken chart images won't leave empty panels.
-
-
 ---
 
-<div align="center">
+## Opportunity focus
 
-**Open to opportunities** in AI operations, data annotation, AI evaluation, onboarding operations and project coordination.
+AI operations · Data annotation · AI evaluation support · Document annotation · Onboarding operations · Project coordination
 
-[Visit my portfolio](https://rishavbiswas7931.github.io/rishavbiswas7931/)
+[**Visit my portfolio →**](https://rishavbiswas7931.github.io/rishavbiswas7931/)
 
-</div>
+<sub>Public profile content is limited to experience and credentials that have been shared. Role descriptions should be checked against formal employment records before use in applications.</sub>
