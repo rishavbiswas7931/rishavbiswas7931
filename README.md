@@ -111,14 +111,22 @@ Dated November 16, 2026.
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=rishavbiswas7931&show_icons=true&hide_border=true&bg_color=0B1220&title_color=9DB7D5&text_color=D8E1EC&icon_color=7AA2CE" alt="GitHub statistics"/>
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rishavbiswas7931&layout=compact&hide_border=true&bg_color=0B1220&title_color=9DB7D5&text_color=D8E1EC" alt="Top languages"/>
+<a href="https://github.com/rishavbiswas7931"><img src="https://img.shields.io/github/followers/rishavbiswas7931?label=Followers&style=for-the-badge&logo=github&color=20364f" alt="GitHub followers"></a>
+<a href="https://github.com/rishavbiswas7931?tab=repositories"><img src="https://img.shields.io/badge/Public%20repositories-View%20projects-20364f?style=for-the-badge&logo=github" alt="View public repositories"></a>
+<a href="https://github.com/rishavbiswas7931"><img src="https://img.shields.io/badge/Activity-View%20contributions-20364f?style=for-the-badge&logo=github" alt="View contributions"></a>
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=rishavbiswas7931&bg_color=0B1220&color=9DB7D5&line=6ED5E6&point=D8E1EC&area=true&hide_border=true" alt="Contribution activity graph"/>
+</div>
+
+### Contribution activity
+
+<div align="center">
 
 ![Contribution snake](https://raw.githubusercontent.com/rishavbiswas7931/rishavbiswas7931/output/github-contribution-grid-snake-dark.svg)
 
 </div>
+
+> The dashboard links directly to live GitHub data. No third-party statistics cards are embedded here, so broken chart images won't leave empty panels.
+
 
 ---
 
