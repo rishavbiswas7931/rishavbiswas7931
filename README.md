@@ -12,9 +12,9 @@
 
 ---
 
-## Profile
+## About
 
-I am an operations and coordination professional with experience across AI-related project work, business operations, hospitality, technical coordination and maritime operations. I enjoy keeping work organised, communicating clearly with different stakeholders and learning how new technologies can solve practical problems.
+I am an operations and coordination professional with experience across AI-related project work, business operations, customer-facing environments, technical coordination and maritime operations. I enjoy keeping work organised, communicating clearly with different stakeholders and learning how new technologies can solve practical problems.
 
 My AI-related project exposure includes Mercor's Project Odin and work through Ango Hub, including project-based evaluation, transcription and matching tasks. I value accuracy, clear instructions, consistency and careful review.
 
@@ -24,12 +24,10 @@ My AI-related project exposure includes Mercor's Project Odin and work through A
 |---|---|
 | Bright Faith Pvt. Ltd. | State Coordinator |
 | Mercor | Project Odin – AI-related project work |
-| Ango Hub | Korean POC / matching and related project tasks |
+| Ango Hub | Korean POC / matching-related project tasks |
 | OYO | Hospitality and operations experience |
 | Biswas Global Group | Technical Head |
 | Synergy Maritime Pvt. Ltd. | Deck Cadet – 9-month contract |
-
-*Role descriptions are concise summaries. Dates and exact responsibilities can be added after checking against my CV.*
 
 ## Areas of experience
 
