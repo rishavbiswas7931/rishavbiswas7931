@@ -58,3 +58,13 @@ My AI-related project exposure includes Mercor's Project Odin and work through A
 *Open to opportunities in AI operations, data annotation, AI evaluation, onboarding operations and project coordination.*
 
 </div>
+
+
+---
+
+## Certifications & Recognition
+
+- **Claude Academy — AI Fluency: Framework and Foundations** — course completion badge, issued November 28, 2026. [Verify badge](https://academy.claude.com/verify/11ccb4c0adc71ad27d2adcf1d57b6072)
+- **Mercor — Introduction to Agents** — certificate of recognition, completed November 6, 2026. Certificate number: `MRC-2026-B6LXUY48`. [Verify certificate](https://work.mercor.com/learn/verify/MRC-2026-B6LXUY48)
+- **micro1 — AI Interview Recognition** — outstanding performance in micro1’s AI interview, dated November 16, 2026.
+
